@@ -1,0 +1,13 @@
+# Sample news tape for the replay backtest. One JSON object per line.
+{"timestamp": "2024-05-01T13:30:00Z", "tickers": ["AAPL"], "headline": "Apple beats quarterly earnings, raises guidance on services growth", "body": "Revenue above consensus; guidance lifted.", "source": "SAMPLE"}
+{"timestamp": "2024-05-01T13:31:00Z", "tickers": ["AAPL"], "headline": "Apple beats quarterly earnings, raises guidance on services growth", "body": "Rebroadcast of the same wire story (tests de-dup).", "source": "SAMPLE"}
+{"timestamp": "2024-05-01T13:38:00Z", "tickers": ["TSLA"], "headline": "Tesla recalls vehicles over software defect, shares slide", "body": "Recall affects a software system.", "source": "SAMPLE"}
+{"timestamp": "2024-05-01T13:45:00Z", "tickers": ["MSFT"], "headline": "Microsoft cloud revenue disappoints, misses analyst estimates", "body": "Azure growth decelerated.", "source": "SAMPLE"}
+{"timestamp": "2024-05-01T13:52:00Z", "tickers": ["NVDA"], "headline": "Nvidia announces new chip; reception is mixed and uncertain", "body": "Commentary divided.", "source": "SAMPLE"}
+{"timestamp": "2024-05-01T14:00:00Z", "tickers": ["TSLA"], "headline": "Tesla unveils record delivery numbers, analysts upgrade rating", "body": "Conflicting positive story within the window.", "source": "SAMPLE"}
+{"timestamp": "2024-05-01T14:15:00Z", "tickers": ["AAPL"], "headline": "Apple supplier reports strong demand, upgrades outlook", "body": "Second, independent positive AAPL story later in the day.", "source": "SAMPLE"}
+{"timestamp": "2024-05-01T14:30:00Z", "tickers": ["AMZN"], "headline": "Amazon misses on revenue, warns on weak guidance", "body": "Guidance below estimates.", "source": "SAMPLE"}
+{"timestamp": "2024-05-01T14:45:00Z", "tickers": ["MSFT"], "headline": "Microsoft announces record cloud contract, shares surge", "body": "Large new contract.", "source": "SAMPLE"}
+{"timestamp": "2024-05-01T15:00:00Z", "tickers": ["GOOG"], "headline": "Google probe widens; regulator signals lawsuit", "body": "Antitrust pressure intensifies.", "source": "SAMPLE"}
+{"timestamp": "2024-05-01T15:20:00Z", "tickers": ["NVDA"], "headline": "Nvidia data-center demand strong, analysts raise targets", "body": "Upgrades across the street.", "source": "SAMPLE"}
+{"timestamp": "2024-05-01T15:40:00Z", "tickers": ["TSLA"], "headline": "Tesla faces new lawsuit over defect, shares fall", "body": "Litigation risk.", "source": "SAMPLE"}

@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "news-trading-teaching"
+version = "0.1.0"
+description = "A teaching skeleton for a news-sentiment trading pipeline (ingest, score, signal, risk, execute, backtest)."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+keywords = ["teaching", "quant", "trading", "sentiment", "backtest", "finance"]
+authors = [{ name = "Course Staff" }]
+
+# Core package is standard-library only — installs cleanly anywhere.
+dependencies = []
+
+[project.optional-dependencies]
+finbert = ["transformers>=4.30", "torch>=2.0"]
+alpaca = ["alpaca-py>=0.20"]
+notebook = ["jupyter", "pandas", "matplotlib"]
+all = ["transformers>=4.30", "torch>=2.0", "alpaca-py>=0.20",
+       "jupyter", "pandas", "matplotlib"]
+
+[project.scripts]
+news-trading-backtest = "news_trading.runners:_backtest_cli"
+
+# Flat layout: the package folder sits at the repo root (not under src/).
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["news_trading*"]
+
+[tool.setuptools.package-data]
+"news_trading.data" = ["*.jsonl"]
